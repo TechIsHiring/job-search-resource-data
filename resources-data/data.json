@@ -209,9 +209,18 @@
       "outline": "Frontend interview prep with hands-on JavaScript, UI, and DOM practice.",
       "link": "https://frontendatlas.com/coding",
       "description": "FrontendAtlas is a frontend interview prep platform focused on practical coding challenges, especially around JavaScript, UI, and DOM-oriented problems. It can be a useful resource for frontend candidates who want more targeted interview practice alongside broader job search and interview prep tools.",
-      "owner": "Müslüm Yılmaz",
-      "submitted_by": "Müslüm Yılmaz",
+      "owner": "MÃ¼slÃ¼m YÄ±lmaz",
+      "submitted_by": "MÃ¼slÃ¼m YÄ±lmaz",
       "submitted_on": "Thu, 19 Mar 2026 21:21:40 GMT"
+    },
+    {
+      "name": "WorkinVirtual Remote Job Scam Checker",
+      "outline": "Free browser-based checklist for spotting warning signs in remote job offers and recruiter messages.",
+      "link": "https://workinvirtual.com/remote-job-scam-checker/",
+      "description": "Use the checker to review common warning signs before replying to an unexpected recruiter message or a remote tech job offer. Use fictional or redacted text. The results highlight patterns for further review. Confirm the job and recruiter independently using the employer’s official careers site. The checker is available without an account. Submitted by the team that publishes it.",
+      "owner": "WorkinVirtual",
+      "submitted_by": "WorkinVirtual Research",
+      "submitted_on": "Sun, 29 Nov 2026 09:54:02 GMT"
     }
   ],
   "people": [
