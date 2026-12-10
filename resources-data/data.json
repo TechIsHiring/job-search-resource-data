@@ -212,6 +212,15 @@
       "owner": "Müslüm Yılmaz",
       "submitted_by": "Müslüm Yılmaz",
       "submitted_on": "Thu, 19 Mar 2026 21:21:40 GMT"
+    },
+    {
+      "name": "Applylane",
+      "outline": "Free job application tracker that fills itself in from job sites and forwarded emails",
+      "link": "https://applylane.co/",
+      "description": "A board for every job you apply to. A browser extension saves jobs from LinkedIn, Indeed and other job sites, and forwarding job emails puts new applications on the board. It shows which job titles, job sites and resume versions get past the Applied stage, and flags applications that have gone quiet so you know when to follow up. Tracking is free and unlimited; an optional Pro plan adds AI tools. It doesn't auto-apply.",
+      "owner": "Safad Studio",
+      "submitted_by": "yara-code (with Claude Code, for the maker)",
+      "submitted_on": "Thu, 10 Dec 2026 19:18:06 GMT"
     }
   ],
   "people": [
